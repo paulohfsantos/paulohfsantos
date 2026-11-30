@@ -30,7 +30,7 @@
  
 | Project | Description | Stack |
 |---|---|---|
-| [investment-tracker-br](https://github.com/paulohfsantos/REPO) | Aggregates Brazilian stock and REIT (FII) data | Go · Fiber · PostgreSQL |
+| [investment-tracker-br](https://github.com/paulohfsantos/investment-tracker-go) | Aggregates Brazilian stock and REIT (FII) data | Go · Fiber · PostgreSQL |
 | [mini-bank](https://github.com/paulohfsantos/mini-bank) | A small accounts-and-transfers system built with the practices of a corporate bank | NestJS · NextJS · AWS · SQS · Postgres |
  
 ---
