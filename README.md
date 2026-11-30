@@ -5,14 +5,13 @@
   <a href="https://linkedin.com/in/paulohfsantos" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <!-- <a href="https://SEU_PORTFOLIO_AQUI" target="_blank"><img src="https://img.shields.io/badge/Portfolio-111111?style=flat&logo=googlechrome&logoColor=white" alt="Portfolio"/></a> -->
 </p>
----
  
 ### About me
  
-- 💼 ~6 years building software, currently a **Senior Full-Stack Engineer at [Compass.uol](https://compass.uol)**
+- 💼 ~6 years building software, currently a **Senior Full-Stack Engineer**
 - 🏦 Delivered products for enterprise clients in **fintech, banking, retail, loyalty and automotive** — from mobile apps built from scratch to large Angular + Java platforms
 - ⚙️ Backend of choice: **Go**. Also comfortable with NestJS, Java and Node
-- 📱 Frontend & mobile: **Angular** and **React Native (Expo)**
+- 📱 Frontend & mobile: **Angular, React and Vue** and **React Native (Expo), Android/iOS Development**
 - ☁️ Cloud & infra: **AWS** (Lambda, ECS, API Gateway), **Docker**, **Terraform**
 - 🔐 Postgraduate student in **Cybersecurity** at PUCPR — researching Docker security and pentesting
 - 🏢 Founder of a small software development company
@@ -22,7 +21,7 @@
 <p align="left">
   <img src="https://skillicons.dev/icons?i=go,ts,java,nodejs,nestjs&perline=10" alt="Languages & backend"/>
   <br/>
-  <img src="https://skillicons.dev/icons?i=angular,react,vue&perline=10" alt="Frontend & mobile"/>
+  <img src="https://skillicons.dev/icons?i=angular,react,vue,kotlin&perline=10" alt="Frontend"/>
   <br/>
   <img src="https://skillicons.dev/icons?i=postgres,aws,docker,terraform,linux,git&perline=10" alt="Data, cloud & tooling"/>
 </p>
