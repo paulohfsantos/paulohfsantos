@@ -3,7 +3,6 @@
  
 <p align="center">
   <a href="https://linkedin.com/in/paulohfsantos" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:SEU_EMAIL_AQUI"><img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white" alt="Email"/></a>
   <!-- <a href="https://SEU_PORTFOLIO_AQUI" target="_blank"><img src="https://img.shields.io/badge/Portfolio-111111?style=flat&logo=googlechrome&logoColor=white" alt="Portfolio"/></a> -->
 </p>
 ---
